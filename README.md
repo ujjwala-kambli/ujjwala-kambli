@@ -1,3 +1,4 @@
+
 # <p align="center">Hi 👋, I'm Ujjwala Kambli</p>
 
 <h3 align="center">Web Developer | Frontend Developer | Software Developer</h3>
@@ -7,7 +8,7 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=ujjwala-kambli&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=ujjwala-kambli&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
 ---
@@ -28,7 +29,7 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,php,mysql,python,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,php,mysql,python,git,github,vscode" alt="Tech Stack"/>
 </p>
 
 ---
@@ -63,8 +64,12 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ujjwala-kambli&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwala-kambli&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<a href="https://github.com/ujjwala-kambli">
+<img src="https://github-readme-stats.vercel.app/api?username=ujjwala-kambli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
+</a>
+<a href="https://github.com/ujjwala-kambli">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwala-kambli&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Most Used Languages"/>
+</a>
 </p>
 
 ---
@@ -72,7 +77,9 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwala-kambli&theme=tokyo-night&hide_border=true" width="100%"/>
+<a href="https://github.com/ujjwala-kambli">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwala-kambli&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+</a>
 </p>
 
 ---
@@ -80,14 +87,18 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-<a href="https://www.linkedin.com/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<a href="https://www.linkedin.com/in/ujjwala-kambli/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/ujjwala-kambli">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 </p>
 
 ---
 
 <h3 align="center"><i>"Code. Learn. Build. Repeat."</i></h3>
+
+<p align="center">
+⭐ Thanks for visiting my profile!
+</p>
