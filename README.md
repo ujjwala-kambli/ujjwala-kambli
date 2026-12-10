@@ -64,11 +64,16 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-<a href="https://github.com/ujjwala-kambli">
-<img src="https://github-readme-stats.vercel.app/api?username=ujjwala-kambli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
+<img src="https://img.shields.io/github/followers/ujjwala-kambli?label=Followers&style=for-the-badge&logo=github&color=blue" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/stars/ujjwala-kambli?label=Total%20Stars&style=for-the-badge&logo=github&color=yellow" alt="GitHub Stars"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/ujjwala-kambli?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-Public%20Repositories-181717?style=for-the-badge&logo=github" alt="Public Repositories"/>
 </a>
-<a href="https://github.com/ujjwala-kambli">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwala-kambli&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Most Used Languages"/>
+<a href="https://github.com/ujjwala-kambli?tab=overview">
+<img src="https://img.shields.io/badge/View-GitHub%20Profile-0969DA?style=for-the-badge&logo=github" alt="GitHub Profile"/>
 </a>
 </p>
 
@@ -78,7 +83,13 @@ Building modern websites, exploring new technologies, and turning ideas into rea
 
 <p align="center">
 <a href="https://github.com/ujjwala-kambli">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwala-kambli&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://img.shields.io/badge/Contribution%20Activity-View%20My%20GitHub%20Profile-2ea44f?style=for-the-badge&logo=github" alt="Contribution Activity"/>
+</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ujjwala-kambli">
+View my complete GitHub contribution calendar and activity →
 </a>
 </p>
 
